@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How many vacation days do employees get per year?",
+    "reference_answer": "Full-time employees accrue 20 vacation days per calendar year."
+  },
+  {
+    "question": "How many days per week can employees work remotely?",
+    "reference_answer": "Employees may work remotely up to 3 days per week, coordinated with their manager at least 24 hours in advance."
+  },
+  {
+    "question": "How much notice must an employee give before resigning?",
+    "reference_answer": "At least 30 days of written notice to their manager and HR."
+  },
+  {
+    "question": "How many weeks of paid parental leave does the company offer?",
+    "reference_answer": "16 weeks of fully paid parental leave, to be taken within 12 months of the qualifying event."
+  },
+  {
+    "question": "What is the annual home office equipment stipend?",
+    "reference_answer": "$1,000 per year for employees who work remotely at least one day per week."
+  },
+  {
+    "question": "What percentage of medical, dental, and vision premiums does the company cover for employees?",
+    "reference_answer": "90% of premiums for employees, and 70% for dependents."
+  },
+  {
+    "question": "By when must employees submit expense reimbursements?",
+    "reference_answer": "Within 60 days of the expense date. Expenses over $500 require prior manager approval."
+  },
+  {
+    "question": "In what year was Northwind Traveling Gear Co. founded, and where is it headquartered?",
+    "reference_answer": "Founded in 2011, headquartered in Portland, Oregon."
+  },
+  {
+    "question": "How many sick days do employees get, and do they roll over?",
+    "reference_answer": "10 sick days per year, and they do not roll over."
+  },
+  {
+    "question": "Does the handbook say anything about the company's stock option policy?",
+    "reference_answer": "No - the handbook does not mention stock options at all, so the system should say it cannot find this information rather than guessing."
+  }
+]
